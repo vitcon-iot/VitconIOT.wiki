@@ -85,6 +85,14 @@ loop 함수에서 Device->Server 아이템에 어떤 데이터를 실어 보낼 
         item1.Set(digitalRead(2));
     }
 
+프로세스가 지속적으로 실행되도록 하기 위해 loop함수에 `comm.Run();` 를 추가한다
+
+    void loop()
+    {
+        item1.Set(digitalRead(2));
+        comm.Run();
+    }
+
 종합적으로 서버와의 통신에 필요한 최소한의 코드는 아래와 같은 형태가 될 것이다.
 
     #include <VitconBrokerComm.h>
@@ -109,6 +117,7 @@ loop 함수에서 Device->Server 아이템에 어떤 데이터를 실어 보낼 
     void loop()
     {
         item1.Set(digitalRead(2));
+        comm.Run();
     }
 
 ## Examples
