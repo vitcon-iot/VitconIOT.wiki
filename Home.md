@@ -41,11 +41,12 @@ Arduino sketch에서 Vitcon IoT 서버와의 통신을 진행하기 위해서는
 
     const int ITEM_COUNT = 2;
 
-아이템 개수 지정이 끝났다면 실제 아이템들을 선언한다. 아이템은 binary, integer, float의 3가지 형태를 지정할 수 있으며 각각
+아이템 개수 지정이 끝났다면 실제 아이템들을 선언한다. 아이템은 binary, integer, float, String의 4가지 형태를 지정할 수 있으며 각각
 
 * IOTItemBin
 * IOTItemInt
 * IOTItemFlo
+* IOTItemStr
 
 의 형태를 가진다. 또한 각 형태는 생성자에 따라 데이터의 전송 방향이 Device->Server, Server->Device 두 가지로 나뉜다.
 
