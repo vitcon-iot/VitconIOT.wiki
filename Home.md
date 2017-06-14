@@ -18,7 +18,9 @@ git 커맨드 명령어를 사용하고자 한다면
 
     git clone https://github.com/vitcon-iot/VitconIOT.git
 
-로 저장소 전체를 불러올 수 있다.
+로 VitconIOT 저장소 전체를 불러올 수 있다.
+
+만일 Arduino sketch가 실행되어 있는 상태에서 라이브러리를 설치하였다면 Arduino sketch를 재시작하거나 Library Manager를 한번 실행 하여야 정상적으로 사용할 수 있다.
 
 ## Modules
 VitconIOT는 두 가지의 모듈로 구성된다.
@@ -134,7 +136,7 @@ loop 함수에서 Device->Server 아이템에 어떤 데이터를 실어 보낼 
     }
 
 ## Examples
-이 항목에서는 VitconIOT 라이브러리에 동봉된 예제에 대해 알아볼 수 있다.
+이 항목에서는 VitconIOT 라이브러리에 포함된 예제에 대해 알아볼 수 있다.
 * [RemotePWM](https://github.com/vitcon-iot/VitconIOT/blob/master/examples/RemotePWM/RemotePWM.ino)
 * [SimpleSwitch](https://github.com/vitcon-iot/VitconIOT/blob/master/examples/SimpleSwitch/SimpleSwitch.ino)
 * [Temperature](https://github.com/vitcon-iot/VitconIOT/blob/master/examples/Temperature/Temperature.ino)
