@@ -1,4 +1,4 @@
-> Home > VitconBrokerComm
+> [Home](https://github.com/vitcon-iot/VitconIOT/wiki) > VitconBrokerComm
 본 모듈은 Vitcon IOT 서버와의 통신을 담당한다.
 
 ## Class
@@ -10,7 +10,7 @@
 * void Run() : 프로세스 진행.
 
 ## Usage
-BrokerComm은 생성자에서 IOTItem 배열과 개수, 서버에서 할당받은 device id와 serial port 1개를 인자로 요구한다.
+BrokerComm 클래스는 생성자에서 [IOTItem](https://github.com/vitcon-iot/VitconIOT/wiki/VitconIOTItem) 배열과 개수, 서버에서 할당받은 device id와 serial port 1개를 인자로 요구한다.
 <pre>
 class BrokerComm
 {
@@ -41,7 +41,7 @@ void setup()
      .
 </pre>
 
-Timeout과 interval 시간을 설정한다. 따로 설정하지 않을 시 default 값은 1000ms가 된다.
+Timeout과 interval 시간을 설정한다. 따로 설정하지 않을 시 default 값은 1000ms 이다.
 
 <pre>
 void setup()
@@ -69,3 +69,5 @@ void loop()
 
 ## Restrictions
 해당 모듈을 사용할 때는 Arduino의 지연 함수인 `delay()`를 호출하면 문제가 발생할 수 있다. 시간 지연이 필요하다면 `millis()`등의 시간 함수를 응용해서 사용하여야 한다.
+### Delay Example
+[BlinkWithoutDelay](https://www.arduino.cc/en/Tutorial/BlinkWithoutDelay)
