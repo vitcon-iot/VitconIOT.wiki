@@ -1,4 +1,4 @@
-> Home > VitconIOTItem
+> [Home](https://github.com/vitcon-iot/VitconIOT/wiki) > VitconIOTItem
 
 본 모듈은 Vitcon IOT 서버와의 통신에 사용되는 IOT 아이템을 정의한 것으로 1개의 추상 클래스와 여기에서 상속되는 4개의 파생 클래스로 구성되어 있다.
 
