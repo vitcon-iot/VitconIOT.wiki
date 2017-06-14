@@ -5,7 +5,7 @@ VitconIOT의 모든 class는 vitcon 네임스페이스에 속한다. 이는 Vitc
 이 라이브러리가 작동하기 위해서는 [VitconCommon](https://github.com/vitcon-iot/VitconCommon) 라이브러리가 필요하다.
 
 ## Compatiblity
-오직 AVR MCU를 사용하는 기기에서만 정상적인 작동을 보장한다. 다른 MCU를 사용하는 Arduino 기기에서의 작동은 보장할 수 없다.
+오직 AVR MCU를 사용하는 Arduino 기기에서만 정상적인 작동을 보장한다. 다른 기기 혹은 다른 MCU를 사용하는 Arduino 기기에서의 작동은 보장할 수 없다.
 
 ## Installing
 [VitconCommon](https://github.com/vitcon-iot/VitconCommon) 라이브러리와 [VitconIOT](https://github.com/vitcon-iot/VitconIOT/archive/master.zip) 라이브러리 압축 파일을 다운받아 Arduino library 폴더에 압축을 해제하는 것으로 라이브러리 설치가 완료된다.
@@ -53,7 +53,19 @@ Arduino sketch에서 Vitcon IoT 서버와의 통신을 진행하기 위해서는
 
     IOTItemBin item1;
 
-Server->Device 아이템을 생성하고 싶은 경우에는 생성자에 callback함수를 하나 입력한다. Callback함수는 항상 아이템보다 코드상에서 위에 위치해야 한다. 만일 서버로부터 binary 형태의 데이터를 받아 디지털 포트를 제어하고 싶다면 아래와 같이 입력하면 된다.
+Server->Device 아이템을 생성하고 싶은 경우에는 생성자에 callback함수를 하나 입력한다. 만일 서버로부터 binary 형태의 데이터를 받아 디지털 포트를 제어하고 싶다면 아래와 같은 형태로 입력하면 된다.
+
+    void callback_function(bool);
+
+    IOTItemBin item2(callback_function);
+
+    .
+    .
+    .
+
+    void callback_function(bool val) { digitalWrite(2, val); }
+
+또는 함수원형 선언 없이 바로 정의할 수도 있다. 이 경우에는 callback함수의 정의가 항상 아이템보다 먼저 위치해야 한다.
 
     void callback_function(bool val) { digitalWrite(2, val); }
     IOTItemBin item2(callback_function);
@@ -93,7 +105,7 @@ loop 함수에서 Device->Server 아이템에 어떤 데이터를 실어 보낼 
         comm.Run();
     }
 
-종합적으로 서버와의 통신에 필요한 최소한의 코드는 아래와 같은 형태가 될 것이다.
+종합적으로 서버와의 통신에 필요한 최소한의 코드는 아래와 비슷한 형태가 될 것이다.
 
     #include <VitconBrokerComm.h>
     using namespace vitcon;
