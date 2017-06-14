@@ -25,7 +25,18 @@
 
 ## Usage
 
-각 파생 클래스들은 두 가지 형태의 생성자를 가지며 호출하는 생성자에 따라 데이터의 전송 방향이 달라진다.
+각 파생 클래스들은 인자가 없는 형태, 함수를 인자로 받는 두 가지 형태의 생성자를 가지며 호출하는 생성자에 따라 데이터의 전송 방향이 달라진다.
+
+<pre>
+class IOTItemBin: public IOTItem
+{
+    public:
+        IOTItemBin();
+        IOTItemBin(void (* func)(bool));
+        .
+        .
+        .</pre>
+
 
 <pre>IOTItemBin item; // Like this, transfer 'item' data to server
     
