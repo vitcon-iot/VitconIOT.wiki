@@ -48,13 +48,13 @@ Arduino sketch에서 Vitcon IoT 서버와의 통신을 진행하기 위해서는
 * IOTItemFlo
 * IOTItemStr
 
-의 형태를 가진다. 또한 각 형태는 생성자에 따라 데이터의 전송 방향이 Device->Server, Server->Device 두 가지로 나뉜다.
+의 형태를 가진다. 또한 각 형태는 생성자에 따라 데이터의 전송 방향이 Device->Server, Server->Device 로 나뉜다.
 
-가령 binary 형태의 Device->Server 아이템을 선언하겠다면 아래와 같이 입력하면 된다.
+가령 binary 데이터를 서버로 전송하는 아이템을 선언하겠다면 아래와 같이 입력하면 된다.
 
     IOTItemBin item1;
 
-Server->Device 아이템을 생성하고 싶은 경우에는 생성자에 callback함수를 하나 입력한다. 만일 서버로부터 binary 형태의 데이터를 받아 디지털 포트를 제어하고 싶다면 아래와 같은 형태로 입력하면 된다.
+서버에서 데이터를 가져오는 아이템을 생성하고 싶은 경우에는 인자로 callback함수를 하나 입력한다. 만일 서버로부터 binary 형태의 데이터를 받아 디지털 포트를 제어하고 싶다면 아래와 같은 형태로 입력하면 된다.
 
     void callback_function(bool);
 
@@ -66,7 +66,7 @@ Server->Device 아이템을 생성하고 싶은 경우에는 생성자에 callba
 
     void callback_function(bool val) { digitalWrite(2, val); }
 
-또는 함수원형 선언 없이 바로 정의할 수도 있다. 이 경우에는 callback함수의 정의가 항상 아이템보다 먼저 위치해야 한다.
+또는 함수원형 선언 없이 바로 정의할 수도 있다. 이 경우에는 callback함수의 정의가 항상 아이템보다 상단에 위치해야 한다.
 
     void callback_function(bool val) { digitalWrite(2, val); }
     IOTItemBin item2(callback_function);
