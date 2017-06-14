@@ -11,17 +11,17 @@
 
 각 파생 클래스들은 생성 시 호출하는 생성자에 따라 데이터의 전송 방향이 달라진다. 
 
-## Member Function
+## Public Member Function
 ### Common
 추상 클래스에서 제공하는 가상 함수이다.
-* virtual const uint8_t* GetData() : 서버로부터 얻은 값을 return 한다. Public.
-* virtual void SetData(const uint8_t*) : 서버로 전송할 값을 설정한다. Public.
-* virtual void Written() : 서버에서 값이 쓰여졌을 떄 실행되는 함수. Public.
+* virtual const uint8_t* GetData() : 서버로부터 얻은 값을 return 한다.
+* virtual void SetData(const uint8_t*) : 서버로 전송할 값을 설정한다.
+* virtual void Written() : 서버에서 값이 쓰여졌을 떄 실행되는 함수.
 
 ### Specific
 파생 클래스마다 각자 존재하는 멤버 함수이다.
-* [type] Get() : 서버로부터 얻은 값을 return 한다. 클래스 마다 return 타입이 다름. Public.
-* void Set([type]) : 서버로 전송할 값을 설정한다. 클래스 마다 인자의 타입이 다름. Public.
+* [type] Get() : 서버로부터 얻은 값을 return 한다. 클래스 마다 return 타입이 다름.
+* void Set([type]) : 서버로 전송할 값을 설정한다. 클래스 마다 인자의 타입이 다름.
 
 ## Usage
 
