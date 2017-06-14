@@ -22,7 +22,7 @@ git 커맨드 명령어를 사용하고자 한다면
 
 ## Modules
 VitconIOT는 두 가지의 모듈로 구성된다.
-* VitconBrokerComm
+* [VitconBrokerComm](https://github.com/vitcon-iot/VitconIOT/wiki/VitconBrokerComm)
 * [VitconIOTItem](https://github.com/vitcon-iot/VitconIOT/wiki/VitconIOTItem)
 
 VitconIOTItem 모듈은 Vitcon IoT 서버와에 통신에 사용되는 IoT 아이템의 정의이며 VitconBrokerComm 모듈은 IoT 서버와의 통신을 담당하는 모듈이다.
