@@ -37,9 +37,37 @@ class IOTItemBin: public IOTItem
         .
         .</pre>
 
+서버에 데이터를 전송하도록 설정하려면
 
-<pre>IOTItemBin item; // Like this, transfer 'item' data to server
+<pre>IOTItemBin item; // Like this, transfer 'item' data to server</pre>
+
+서버로 전송할 데이터를 설정하기 위해서는 `Set()` 함수를 사용한다.
+
+<pre>
+void loop()
+{
+    .
+    .
+    item.Set([data]);
+    .
+    .
+</pre>
+
+아이템을 서버에서 데이터를 가져오는 용도로 설정하려면
     
-IOTItemBin item(callback_function); // This way, request 'item' data from the server</pre>
+<pre>IOTItemBin item(callback_function); // This way, request 'item' data from the server</pre>
 
-클래스들의 멤버 함수들은 VitconBrokerComm 모듈에서 사용하기 위한 것이며 사용자가 멤버 함수를 호출할 일은 없다고 봐도 무방하다.
+데이터를 가져오면 인자로 넘겼던 callback 함수가 호출되어 해당 함수에서 데이터 처리가 가능하다.
+
+<pre>
+void callback_function(bool val)
+{
+    .
+    .
+    blah blah
+    .
+    .
+}
+</pre>
+
+다른 멤버 함수들은 VitconBrokerComm 모듈에서 사용하기 위한 것이며 사용자가 `Set()` 이외의 멤버 함수를 호출할 일은 없다고 봐도 무방하다.
