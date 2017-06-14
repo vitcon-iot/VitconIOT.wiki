@@ -14,9 +14,9 @@
 ## Member Function
 ### Common
 추상 클래스에서 제공하는 가상 함수이다.
-* const uint8_t* GetData() : 서버로부터 얻은 값을 return 한다.
-* void SetData(const uint8_t*) : 서버로 전송할 값을 설정한다.
-* void Written() : 서버에서 값이 쓰여졌을 떄 실행되는 함수.
+* virtual const uint8_t* GetData() : 서버로부터 얻은 값을 return 한다. Public.
+* virtual void SetData(const uint8_t*) : 서버로 전송할 값을 설정한다. Public.
+* virtual void Written() : 서버에서 값이 쓰여졌을 떄 실행되는 함수. Public.
 
 ### Specific
 파생 클래스마다 각자 존재하는 멤버 함수이다.
