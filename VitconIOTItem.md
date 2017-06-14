@@ -27,8 +27,8 @@
 
 각 파생 클래스들은 두 가지 형태의 생성자를 가지며 호출하는 생성자에 따라 데이터의 전송 방향이 달라진다.
 
-<pre>IOTItemBin item; // Like this, transfer data from device to server
+<pre>IOTItemBin item; // Like this, transfer 'item' data to server
     
-IOTItemBin item(callback_function); //Otherwise, transfer data from server to device</pre>
+IOTItemBin item(callback_function); // This way, request 'item' data from the server</pre>
 
 클래스들의 멤버 함수들은 VitconBrokerComm 모듈에서 사용하기 위한 것이며 사용자가 멤버 함수를 호출할 일은 없다고 봐도 무방하다.
