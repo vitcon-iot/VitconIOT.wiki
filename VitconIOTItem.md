@@ -9,6 +9,7 @@
 * IOTItemFlo : float형 데이터를 취급
 * IOTItemStr : 문자열 데이터를 취급
 * IOTItemPsh : Push 알림 호출 시 사용
+
 각 파생 클래스들은 생성 시 호출하는 생성자에 따라 데이터의 전송 방향이 달라진다. 
 
 ## Public Member Function
