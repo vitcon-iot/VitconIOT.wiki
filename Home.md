@@ -81,7 +81,7 @@ Vitcon IOT Server에 접속하여 계정을 만들고 Device ID를 할당받는�
 
     (Will be added later)
 
-할당받은 Device ID와 위에서 생성한 아이템으로 BrokerComm 클래스를 선언한다. BrokerComm은 위 정보 외에도 1개의 Serial port를 필요로 하며 입력한 정보를 바탕으로 IoT서버와 통신을 진행하게 된다. 
+할당받은 Device ID와 위에서 생성한 아이템으로 BrokerComm 클래스를 선언한다. BrokerComm은 위 정보 외에도 1개의 Serial port를 필요로 하며 입력한 정보를 바탕으로 IoT서버와 통신을 진행하게 된다. 해당 Serial port에는 Vitcon의 WIFI-LINK처럼 시리얼 데이터를 Vitcon server의 TCP로 전송 가능한 기기가 연결되어 있어야 한다.
 
     const char device_id[] = "12345678901234567890123456789012"; // Chanage device id to yours
     BrokerComm comm(&Serial, device_id, items, ITEM_COUNT);
